@@ -1,0 +1,1650 @@
+{
+    "manifest_version": "1.0.23",
+    "title": "Serain \u2013 Therapy & Mental Wellness Elementor Template Kit",
+    "page_builder": "elementor",
+    "kit_version": "1.0.0",
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots\/global-kit-styles.jpg",
+            "source": "templates\/global.json",
+            "preview_url": "https:\/\/askcreativelab.com",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": null,
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area."
+                ]
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "MetForm Free Consultation",
+            "screenshot": "screenshots\/metform-free-consultation.jpg",
+            "source": "templates\/metform-free-consultation.json",
+            "preview_url": "https:\/\/askcreativelab.com\/serain\/template-kit\/metform-free-consultation\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-other",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "MetForm Contact",
+            "screenshot": "screenshots\/metform-contact.jpg",
+            "source": "templates\/metform-contact.json",
+            "preview_url": "https:\/\/askcreativelab.com\/serain\/template-kit\/metform-contact\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-other",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Megamenu Resources",
+            "screenshot": "screenshots\/megamenu-resources.jpg",
+            "source": "templates\/megamenu-resources.json",
+            "preview_url": "https:\/\/askcreativelab.com\/serain\/template-kit\/megamenu-resources\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-other",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "MetForm Newsletter",
+            "screenshot": "screenshots\/metform-newsletter.jpg",
+            "source": "templates\/metform-newsletter.json",
+            "preview_url": "https:\/\/askcreativelab.com\/serain\/template-kit\/metform-newsletter\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-other",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "MetForm Career",
+            "screenshot": "screenshots\/metform-career.jpg",
+            "source": "templates\/metform-career.json",
+            "preview_url": "https:\/\/askcreativelab.com\/serain\/template-kit\/metform-career\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-other",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Megamenu Services",
+            "screenshot": "screenshots\/megamenu-services.jpg",
+            "source": "templates\/megamenu-services.json",
+            "preview_url": "https:\/\/askcreativelab.com\/serain\/template-kit\/megamenu-services\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-other",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Megamenu Practice",
+            "screenshot": "screenshots\/megamenu-practice.jpg",
+            "source": "templates\/megamenu-practice.json",
+            "preview_url": "https:\/\/askcreativelab.com\/serain\/template-kit\/megamenu-practice\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-other",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Megamenu Home",
+            "screenshot": "screenshots\/megamenu-home.jpg",
+            "source": "templates\/megamenu-home.json",
+            "preview_url": "https:\/\/askcreativelab.com\/serain\/template-kit\/megamenu-home\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-other",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Header",
+            "screenshot": "screenshots\/header.jpg",
+            "source": "templates\/header.json",
+            "preview_url": "https:\/\/askcreativelab.com\/serain\/template-kit\/header\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Footer",
+            "screenshot": "screenshots\/footer.jpg",
+            "source": "templates\/footer.json",
+            "preview_url": "https:\/\/askcreativelab.com\/serain\/template-kit\/footer\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Support Areas",
+            "screenshot": "screenshots\/support-areas.jpg",
+            "source": "templates\/support-areas.json",
+            "preview_url": "https:\/\/askcreativelab.com\/serain\/template-kit\/support-areas\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Testimonials",
+            "screenshot": "screenshots\/testimonials.jpg",
+            "source": "templates\/testimonials.json",
+            "preview_url": "https:\/\/askcreativelab.com\/serain\/template-kit\/testimonials\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Team",
+            "screenshot": "screenshots\/team.jpg",
+            "source": "templates\/team.json",
+            "preview_url": "https:\/\/askcreativelab.com\/serain\/template-kit\/team\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Team Details",
+            "screenshot": "screenshots\/team-details.jpg",
+            "source": "templates\/team-details.json",
+            "preview_url": "https:\/\/askcreativelab.com\/serain\/template-kit\/team-details\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Single Post",
+            "screenshot": "screenshots\/single-post.jpg",
+            "source": "templates\/single-post.json",
+            "preview_url": "https:\/\/askcreativelab.com\/serain\/template-kit\/single-post\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-post",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "About",
+            "screenshot": "screenshots\/about.jpg",
+            "source": "templates\/about.json",
+            "preview_url": "https:\/\/askcreativelab.com\/serain\/template-kit\/about\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Services",
+            "screenshot": "screenshots\/services.jpg",
+            "source": "templates\/services.json",
+            "preview_url": "https:\/\/askcreativelab.com\/serain\/template-kit\/services\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Home 02",
+            "screenshot": "screenshots\/home-02.jpg",
+            "source": "templates\/home-02.json",
+            "preview_url": "https:\/\/askcreativelab.com\/serain\/template-kit\/home-02\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Home 01",
+            "screenshot": "screenshots\/home-01.jpg",
+            "source": "templates\/home-01.json",
+            "preview_url": "https:\/\/askcreativelab.com\/serain\/template-kit\/home-01\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Service Details",
+            "screenshot": "screenshots\/service-details.jpg",
+            "source": "templates\/service-details.json",
+            "preview_url": "https:\/\/askcreativelab.com\/serain\/template-kit\/service-details\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Book Consultation",
+            "screenshot": "screenshots\/book-consultation.jpg",
+            "source": "templates\/book-consultation.json",
+            "preview_url": "https:\/\/askcreativelab.com\/serain\/template-kit\/book-consultation\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "First Visit",
+            "screenshot": "screenshots\/first-visit.jpg",
+            "source": "templates\/first-visit.json",
+            "preview_url": "https:\/\/askcreativelab.com\/serain\/template-kit\/first-visit\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Fees Insurance",
+            "screenshot": "screenshots\/fees-insurance.jpg",
+            "source": "templates\/fees-insurance.json",
+            "preview_url": "https:\/\/askcreativelab.com\/serain\/template-kit\/fees-insurance\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "FAQs",
+            "screenshot": "screenshots\/faqs.jpg",
+            "source": "templates\/faqs.json",
+            "preview_url": "https:\/\/askcreativelab.com\/serain\/template-kit\/faqs\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact",
+            "screenshot": "screenshots\/contact.jpg",
+            "source": "templates\/contact.json",
+            "preview_url": "https:\/\/askcreativelab.com\/serain\/template-kit\/contact\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Career",
+            "screenshot": "screenshots\/career.jpg",
+            "source": "templates\/career.json",
+            "preview_url": "https:\/\/askcreativelab.com\/serain\/template-kit\/career\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Career Details",
+            "screenshot": "screenshots\/career-details.jpg",
+            "source": "templates\/career-details.json",
+            "preview_url": "https:\/\/askcreativelab.com\/serain\/template-kit\/career-details\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Coming Soon",
+            "screenshot": "screenshots\/coming-soon.jpg",
+            "source": "templates\/coming-soon.json",
+            "preview_url": "https:\/\/askcreativelab.com\/serain\/template-kit\/coming-soon\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Blog",
+            "screenshot": "screenshots\/blog.jpg",
+            "source": "templates\/blog.json",
+            "preview_url": "https:\/\/askcreativelab.com\/serain\/template-kit\/blog-2\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "404 Page",
+            "screenshot": "screenshots\/404-page.jpg",
+            "source": "templates\/404-page.json",
+            "preview_url": "https:\/\/askcreativelab.com\/serain\/template-kit\/404-page\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-404",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        }
+    ],
+    "required_plugins": [
+        {
+            "name": "ElementsKit Lite",
+            "version": "4.2.0",
+            "file": "elementskit-lite\/elementskit-lite.php",
+            "author": "Wpmet"
+        },
+        {
+            "name": "Gum Addon for Elementor",
+            "version": "1.3.18",
+            "file": "gum-elementor-addon\/gum-elementor-addon.php",
+            "author": "TemeGUM"
+        },
+        {
+            "name": "MetForm",
+            "version": "4.3.5",
+            "file": "metform\/metform.php",
+            "author": "Wpmet"
+        },
+        {
+            "name": "Elementor",
+            "version": "4.4.1",
+            "file": "elementor\/elementor.php",
+            "author": "Elementor.com"
+        }
+    ],
+    "images": [
+        {
+            "filename": "floral-shape-01.png",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/floral-shape-01.png",
+            "templates": [
+                {
+                    "source": "templates\/megamenu-resources.json",
+                    "name": "Megamenu Resources"
+                },
+                {
+                    "source": "templates\/megamenu-services.json",
+                    "name": "Megamenu Services"
+                },
+                {
+                    "source": "templates\/megamenu-practice.json",
+                    "name": "Megamenu Practice"
+                },
+                {
+                    "source": "templates\/megamenu-home.json",
+                    "name": "Megamenu Home"
+                },
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                },
+                {
+                    "source": "templates\/support-areas.json",
+                    "name": "Support Areas"
+                },
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/team-details.json",
+                    "name": "Team Details"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home-02.json",
+                    "name": "Home 02"
+                },
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                },
+                {
+                    "source": "templates\/service-details.json",
+                    "name": "Service Details"
+                },
+                {
+                    "source": "templates\/book-consultation.json",
+                    "name": "Book Consultation"
+                },
+                {
+                    "source": "templates\/first-visit.json",
+                    "name": "First Visit"
+                },
+                {
+                    "source": "templates\/fees-insurance.json",
+                    "name": "Fees Insurance"
+                },
+                {
+                    "source": "templates\/faqs.json",
+                    "name": "FAQs"
+                },
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                },
+                {
+                    "source": "templates\/career.json",
+                    "name": "Career"
+                },
+                {
+                    "source": "templates\/career-details.json",
+                    "name": "Career Details"
+                },
+                {
+                    "source": "templates\/coming-soon.json",
+                    "name": "Coming Soon"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                },
+                {
+                    "source": "templates\/404-page.json",
+                    "name": "404 Page"
+                }
+            ],
+            "filesize": 31100,
+            "dimensions": [
+                800,
+                800
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "logo-icon-overlay-4.png",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/logo-icon-overlay-4.png",
+            "templates": [
+                {
+                    "source": "templates\/megamenu-services.json",
+                    "name": "Megamenu Services"
+                },
+                {
+                    "source": "templates\/megamenu-practice.json",
+                    "name": "Megamenu Practice"
+                }
+            ],
+            "filesize": 15276,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "serain-logo-02.png",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/serain-logo-02.png",
+            "templates": [
+                {
+                    "source": "templates\/header.json",
+                    "name": "Header"
+                },
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                }
+            ],
+            "filesize": 45086,
+            "dimensions": [
+                1500,
+                414
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "serain-logo01.png",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/serain-logo01.png",
+            "templates": [
+                {
+                    "source": "templates\/header.json",
+                    "name": "Header"
+                }
+            ],
+            "filesize": 45463,
+            "dimensions": [
+                1500,
+                409
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "logo-icon-overlay.png",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/logo-icon-overlay.png",
+            "templates": [
+                {
+                    "source": "templates\/support-areas.json",
+                    "name": "Support Areas"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home-02.json",
+                    "name": "Home 02"
+                },
+                {
+                    "source": "templates\/book-consultation.json",
+                    "name": "Book Consultation"
+                },
+                {
+                    "source": "templates\/first-visit.json",
+                    "name": "First Visit"
+                },
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                }
+            ],
+            "filesize": 24465,
+            "dimensions": [
+                1500,
+                1500
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "logo-icon-overlay-2.png",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/logo-icon-overlay-2.png",
+            "templates": [
+                {
+                    "source": "templates\/support-areas.json",
+                    "name": "Support Areas"
+                },
+                {
+                    "source": "templates\/home-02.json",
+                    "name": "Home 02"
+                },
+                {
+                    "source": "templates\/fees-insurance.json",
+                    "name": "Fees Insurance"
+                }
+            ],
+            "filesize": 52147,
+            "dimensions": [
+                2500,
+                2500
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "b8d1e95c-a2fd-4ada-9af8-59cc6f960fbf.webp",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/b8d1e95c-a2fd-4ada-9af8-59cc6f960fbf.webp",
+            "templates": [
+                {
+                    "source": "templates\/support-areas.json",
+                    "name": "Support Areas"
+                },
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home-02.json",
+                    "name": "Home 02"
+                },
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                },
+                {
+                    "source": "templates\/first-visit.json",
+                    "name": "First Visit"
+                },
+                {
+                    "source": "templates\/fees-insurance.json",
+                    "name": "Fees Insurance"
+                },
+                {
+                    "source": "templates\/faqs.json",
+                    "name": "FAQs"
+                },
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                },
+                {
+                    "source": "templates\/career.json",
+                    "name": "Career"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                }
+            ],
+            "filesize": 119840,
+            "dimensions": [
+                2100,
+                1400
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/photos\/b8d1e95c-a2fd-4ada-9af8-59cc6f960fbf"
+        },
+        {
+            "filename": "a43d991e-9154-4253-add8-46797a30fe11.webp",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/a43d991e-9154-4253-add8-46797a30fe11.webp",
+            "templates": [
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                },
+                {
+                    "source": "templates\/home-02.json",
+                    "name": "Home 02"
+                },
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                },
+                {
+                    "source": "templates\/first-visit.json",
+                    "name": "First Visit"
+                }
+            ],
+            "filesize": 162834,
+            "dimensions": [
+                1200,
+                1800
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/photos\/a43d991e-9154-4253-add8-46797a30fe11"
+        },
+        {
+            "filename": "226eb5a2-5986-471f-a6cd-d6696b98f3a4.webp",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/226eb5a2-5986-471f-a6cd-d6696b98f3a4.webp",
+            "templates": [
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/home-02.json",
+                    "name": "Home 02"
+                },
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                }
+            ],
+            "filesize": 166188,
+            "dimensions": [
+                1000,
+                1500
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/photos\/226eb5a2-5986-471f-a6cd-d6696b98f3a4"
+        },
+        {
+            "filename": "smiling-faces-with-colorful-backgrounds-in-a-grid1-EALX4G2.webp",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/smiling-faces-with-colorful-backgrounds-in-a-grid1-EALX4G2.webp",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/team-details.json",
+                    "name": "Team Details"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/home-02.json",
+                    "name": "Home 02"
+                },
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                },
+                {
+                    "source": "templates\/service-details.json",
+                    "name": "Service Details"
+                }
+            ],
+            "filesize": 106932,
+            "dimensions": [
+                1150,
+                1150
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/photos\/8287c9ef-1e20-432e-bd3a-4d029cc1d42e"
+        },
+        {
+            "filename": "smiling-faces-with-colorful-backgrounds-in-a-grid6-EALX4G2.webp",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/smiling-faces-with-colorful-backgrounds-in-a-grid6-EALX4G2.webp",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/home-02.json",
+                    "name": "Home 02"
+                },
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                },
+                {
+                    "source": "templates\/service-details.json",
+                    "name": "Service Details"
+                }
+            ],
+            "filesize": 153402,
+            "dimensions": [
+                1145,
+                1145
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/photos\/8287c9ef-1e20-432e-bd3a-4d029cc1d42e"
+        },
+        {
+            "filename": "smiling-faces-with-colorful-backgrounds-in-a-grid2-EALX4G2.webp",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/smiling-faces-with-colorful-backgrounds-in-a-grid2-EALX4G2.webp",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/home-02.json",
+                    "name": "Home 02"
+                },
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                }
+            ],
+            "filesize": 79124,
+            "dimensions": [
+                1150,
+                1150
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/photos\/8287c9ef-1e20-432e-bd3a-4d029cc1d42e"
+        },
+        {
+            "filename": "smiling-faces-with-colorful-backgrounds-in-a-grid8-EALX4G2.webp",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/smiling-faces-with-colorful-backgrounds-in-a-grid8-EALX4G2.webp",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 97104,
+            "dimensions": [
+                1142,
+                1142
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/photos\/8287c9ef-1e20-432e-bd3a-4d029cc1d42e"
+        },
+        {
+            "filename": "smiling-faces-with-colorful-backgrounds-in-a-grid4-EALX4G2.webp",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/smiling-faces-with-colorful-backgrounds-in-a-grid4-EALX4G2.webp",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 123008,
+            "dimensions": [
+                1145,
+                1145
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/photos\/8287c9ef-1e20-432e-bd3a-4d029cc1d42e"
+        },
+        {
+            "filename": "smiling-faces-with-colorful-backgrounds-in-a-grid9-EALX4G2.webp",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/smiling-faces-with-colorful-backgrounds-in-a-grid9-EALX4G2.webp",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 101094,
+            "dimensions": [
+                1145,
+                1145
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/photos\/8287c9ef-1e20-432e-bd3a-4d029cc1d42e"
+        },
+        {
+            "filename": "52543c0b-5eac-4be8-840c-e1f9199ea0ed.webp",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/52543c0b-5eac-4be8-840c-e1f9199ea0ed.webp",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 238622,
+            "dimensions": [
+                2100,
+                1400
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/photos\/52543c0b-5eac-4be8-840c-e1f9199ea0ed"
+        },
+        {
+            "filename": "client12.png",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/client12.png",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                }
+            ],
+            "filesize": 17340,
+            "dimensions": [
+                1000,
+                260
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "client11.png",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/client11.png",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                }
+            ],
+            "filesize": 14327,
+            "dimensions": [
+                1000,
+                260
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "client10.png",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/client10.png",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                }
+            ],
+            "filesize": 18340,
+            "dimensions": [
+                1000,
+                260
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "client9.png",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/client9.png",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                }
+            ],
+            "filesize": 14173,
+            "dimensions": [
+                1000,
+                260
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "client8.png",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/client8.png",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                }
+            ],
+            "filesize": 21670,
+            "dimensions": [
+                1000,
+                260
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "client7.png",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/client7.png",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                }
+            ],
+            "filesize": 15661,
+            "dimensions": [
+                1000,
+                260
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "client6.png",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/client6.png",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                }
+            ],
+            "filesize": 21736,
+            "dimensions": [
+                1000,
+                260
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "client5.png",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/client5.png",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                }
+            ],
+            "filesize": 18515,
+            "dimensions": [
+                1000,
+                260
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "client4.png",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/client4.png",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                }
+            ],
+            "filesize": 24671,
+            "dimensions": [
+                1000,
+                260
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "client3.png",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/client3.png",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                }
+            ],
+            "filesize": 38556,
+            "dimensions": [
+                1000,
+                260
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "collage-of-happy-multiracial-people-faces-on-gray6-UBNG9AE.jpg",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/collage-of-happy-multiracial-people-faces-on-gray6-UBNG9AE.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                }
+            ],
+            "filesize": 72405,
+            "dimensions": [
+                500,
+                500
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/photos\/153b2819-9e90-45e5-97f1-d433ef158970?"
+        },
+        {
+            "filename": "collage-of-happy-multiracial-people-faces-on-gray5-UBNG9AE.jpg",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/collage-of-happy-multiracial-people-faces-on-gray5-UBNG9AE.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                }
+            ],
+            "filesize": 66507,
+            "dimensions": [
+                500,
+                500
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/photos\/153b2819-9e90-45e5-97f1-d433ef158970?"
+        },
+        {
+            "filename": "collage-of-happy-multiracial-people-faces-on-gray3-UBNG9AE.jpg",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/collage-of-happy-multiracial-people-faces-on-gray3-UBNG9AE.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                }
+            ],
+            "filesize": 77585,
+            "dimensions": [
+                500,
+                500
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/photos\/153b2819-9e90-45e5-97f1-d433ef158970?"
+        },
+        {
+            "filename": "collage-of-happy-multiracial-people-faces-on-gray2-UBNG9AE.jpg",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/collage-of-happy-multiracial-people-faces-on-gray2-UBNG9AE.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                }
+            ],
+            "filesize": 70211,
+            "dimensions": [
+                500,
+                500
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/photos\/153b2819-9e90-45e5-97f1-d433ef158970?"
+        },
+        {
+            "filename": "logo-icon-overlay-3.png",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/logo-icon-overlay-3.png",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/book-consultation.json",
+                    "name": "Book Consultation"
+                },
+                {
+                    "source": "templates\/fees-insurance.json",
+                    "name": "Fees Insurance"
+                },
+                {
+                    "source": "templates\/career.json",
+                    "name": "Career"
+                }
+            ],
+            "filesize": 37206,
+            "dimensions": [
+                2000,
+                2000
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "0293ee4c-149a-4c41-acb9-126c1093fb76.webp",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/0293ee4c-149a-4c41-acb9-126c1093fb76.webp",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/service-details.json",
+                    "name": "Service Details"
+                }
+            ],
+            "filesize": 177176,
+            "dimensions": [
+                2100,
+                1400
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/photos\/0293ee4c-149a-4c41-acb9-126c1093fb76"
+        },
+        {
+            "filename": "a28b0418-2677-423d-afef-64abcc7e27f4.webp",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/a28b0418-2677-423d-afef-64abcc7e27f4.webp",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 134352,
+            "dimensions": [
+                1000,
+                1500
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/photos\/a28b0418-2677-423d-afef-64abcc7e27f4"
+        },
+        {
+            "filename": "bc804db0-08bc-4391-9e51-842b343db260.webp",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/bc804db0-08bc-4391-9e51-842b343db260.webp",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 123552,
+            "dimensions": [
+                1800,
+                1200
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/photos\/bc804db0-08bc-4391-9e51-842b343db260"
+        },
+        {
+            "filename": "icon-4.png",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/icon-4.png",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                }
+            ],
+            "filesize": 44969,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "icon-5.png",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/icon-5.png",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                }
+            ],
+            "filesize": 55074,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "icon-6.png",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/icon-6.png",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                }
+            ],
+            "filesize": 55051,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "icon-7.png",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/icon-7.png",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                }
+            ],
+            "filesize": 53887,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "71765a6b-6430-4c52-bc9e-25d636b88c70.webp",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/71765a6b-6430-4c52-bc9e-25d636b88c70.webp",
+            "templates": [
+                {
+                    "source": "templates\/home-02.json",
+                    "name": "Home 02"
+                }
+            ],
+            "filesize": 187454,
+            "dimensions": [
+                2100,
+                1400
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/photos\/71765a6b-6430-4c52-bc9e-25d636b88c70"
+        },
+        {
+            "filename": "16ae216b-95ff-47db-94ab-bf04457af94f.webp",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/16ae216b-95ff-47db-94ab-bf04457af94f.webp",
+            "templates": [
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                }
+            ],
+            "filesize": 209522,
+            "dimensions": [
+                2400,
+                1600
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/photos\/16ae216b-95ff-47db-94ab-bf04457af94f"
+        },
+        {
+            "filename": "16ae216b-95ff-47db-94ab-bf04457af94f-mobile.webp",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/16ae216b-95ff-47db-94ab-bf04457af94f-mobile.webp",
+            "templates": [
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                }
+            ],
+            "filesize": 159692,
+            "dimensions": [
+                1500,
+                2250
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/photos\/16ae216b-95ff-47db-94ab-bf04457af94f"
+        },
+        {
+            "filename": "icon-1s.png",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/icon-1s.png",
+            "templates": [
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                }
+            ],
+            "filesize": 66076,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "icon-2s.png",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/icon-2s.png",
+            "templates": [
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                }
+            ],
+            "filesize": 63523,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "icon-3s.png",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/icon-3s.png",
+            "templates": [
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                }
+            ],
+            "filesize": 57395,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "dc9674b8-345a-4c5c-9d9e-17b3c63179c5.webp",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/dc9674b8-345a-4c5c-9d9e-17b3c63179c5.webp",
+            "templates": [
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                },
+                {
+                    "source": "templates\/first-visit.json",
+                    "name": "First Visit"
+                }
+            ],
+            "filesize": 104136,
+            "dimensions": [
+                1200,
+                1800
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/photos\/dc9674b8-345a-4c5c-9d9e-17b3c63179c5"
+        },
+        {
+            "filename": "b4f9a611-b14f-4afb-af56-7bf3a690252b.webp",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/b4f9a611-b14f-4afb-af56-7bf3a690252b.webp",
+            "templates": [
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                },
+                {
+                    "source": "templates\/first-visit.json",
+                    "name": "First Visit"
+                }
+            ],
+            "filesize": 174258,
+            "dimensions": [
+                1200,
+                1800
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/photos\/b4f9a611-b14f-4afb-af56-7bf3a690252b"
+        },
+        {
+            "filename": "efc8fa0f-eefb-48b7-8fd8-0fa1e6cdf19e.webp",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/efc8fa0f-eefb-48b7-8fd8-0fa1e6cdf19e.webp",
+            "templates": [
+                {
+                    "source": "templates\/home-01.json",
+                    "name": "Home 01"
+                }
+            ],
+            "filesize": 96416,
+            "dimensions": [
+                2000,
+                2000
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/photos\/efc8fa0f-eefb-48b7-8fd8-0fa1e6cdf19e"
+        },
+        {
+            "filename": "0c8c8cef-8e2d-4325-9bb5-c589dc374e5b.webp",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/0c8c8cef-8e2d-4325-9bb5-c589dc374e5b.webp",
+            "templates": [
+                {
+                    "source": "templates\/first-visit.json",
+                    "name": "First Visit"
+                }
+            ],
+            "filesize": 195916,
+            "dimensions": [
+                2100,
+                1400
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/app.envato.com\/photos\/0c8c8cef-8e2d-4325-9bb5-c589dc374e5b"
+        },
+        {
+            "filename": "404-asset.png",
+            "thumbnail_url": "https:\/\/askcreativelab.com\/serain\/wp-content\/uploads\/sites\/47\/2026\/11\/404-asset.png",
+            "templates": [
+                {
+                    "source": "templates\/404-page.json",
+                    "name": "404 Page"
+                }
+            ],
+            "filesize": 43926,
+            "dimensions": [
+                1500,
+                712
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        }
+    ]
+}
