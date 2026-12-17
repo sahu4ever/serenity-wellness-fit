@@ -1,10 +1,10 @@
 @font-face {
     font-family: 'xs-onboard-icons';
-    src:  url('/serenity/wp-content/plugins/metform/build/assets/fonts/onboard/fonts/xs-onboard-icons.eot?osnmrk');
-    src:  url('/serenity/wp-content/plugins/metform/build/assets/fonts/onboard/fonts/xs-onboard-icons.eot?osnmrk#iefix') format('embedded-opentype'),
-      url('/serenity/wp-content/plugins/metform/build/assets/fonts/onboard/fonts/xs-onboard-icons.ttf?osnmrk') format('truetype'),
-      url('/serenity/wp-content/plugins/metform/build/assets/fonts/onboard/fonts/xs-onboard-icons.woff?osnmrk') format('woff'),
-      url('/serenity/wp-content/plugins/metform/build/assets/fonts/onboard/fonts/xs-onboard-icons.svg?osnmrk#xs-onboard-icons') format('svg');
+    src:  url('/wp-content/plugins/metform/build/assets/fonts/onboard/fonts/xs-onboard-icons.eot?osnmrk');
+    src:  url('/wp-content/plugins/metform/build/assets/fonts/onboard/fonts/xs-onboard-icons.eot?osnmrk#iefix') format('embedded-opentype'),
+      url('/wp-content/plugins/metform/build/assets/fonts/onboard/fonts/xs-onboard-icons.ttf?osnmrk') format('truetype'),
+      url('/wp-content/plugins/metform/build/assets/fonts/onboard/fonts/xs-onboard-icons.woff?osnmrk') format('woff'),
+      url('/wp-content/plugins/metform/build/assets/fonts/onboard/fonts/xs-onboard-icons.svg?osnmrk#xs-onboard-icons') format('svg');
     font-weight: normal;
     font-style: normal;
     font-display: block;
