@@ -23,14 +23,20 @@ if ($firstName === '' || !filter_var($email, FILTER_VALIDATE_EMAIL)) {
 }
 
 // Mailtrap Sandbox SMTP credentials
-$smtpHost = 'sandbox.smtp.mailtrap.io';
-$smtpPort = 2525;
-$smtpUser = 'b621d21cd2306b';
-$smtpPass = '609a9af005645e';
+// $smtpHost = 'sandbox.smtp.mailtrap.io';
+// $smtpPort = 2525;
+// $smtpUser = 'b621d21cd2306b';
+// $smtpPass = '609a9af005645e';
+
+// Hostinger Live SMTP credentials
+$smtpHost = 'smtp.hostinger.com';
+$smtpPort = 465;
+$smtpUser = 'clientservices@serenitywellness.fit';
+$smtpPass = 'Yohannan123*';
 
 //$to      = 'clientservices@serenitywellness.fit';
 $to      = 'sahu4ever@gmail.com';
-$from    = 'website@serenitywellness.fit';
+$from    = 'clientservices@serenitywellness.fit';
 $subject = "New Consultation Request from {$firstName} {$lastName}";
 
 $body = "New consultation form submission:\r\n\r\n"
@@ -52,9 +58,9 @@ $stream = fopen('php://temp', 'r+');
 fwrite($stream, $rawMessage);
 rewind($stream);
 
-$ch = curl_init("smtp://{$smtpHost}:{$smtpPort}");
+$ch = curl_init("smtps://{$smtpHost}:{$smtpPort}");
 curl_setopt_array($ch, [
-    CURLOPT_USE_SSL        => CURLUSESSL_TRY,
+    CURLOPT_USE_SSL        => CURLUSESSL_ALL,
     CURLOPT_USERNAME       => $smtpUser,
     CURLOPT_PASSWORD       => $smtpPass,
     CURLOPT_MAIL_FROM      => "<{$from}>",
