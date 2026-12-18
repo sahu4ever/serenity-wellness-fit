@@ -34,8 +34,7 @@ $smtpPort = 465;
 $smtpUser = 'clientservices@serenitywellness.fit';
 $smtpPass = 'Yohannan123*';
 
-//$to      = 'clientservices@serenitywellness.fit';
-$to      = 'sahu4ever@gmail.com';
+$to      = 'clientservices@serenitywellness.fit';
 $from    = 'clientservices@serenitywellness.fit';
 $subject = "New Consultation Request from {$firstName} {$lastName}";
 
