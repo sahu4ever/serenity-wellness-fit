@@ -10321,7 +10321,7 @@
 							<div class="elementor-widget-container">
 								<nav class="ekit-wid-con ekit_menu_responsive_tablet" aria-label="Single Page Menu"
 									data-hamburger-icon="icon icon-menu-7" data-hamburger-icon-type="icon"
-									data-responsive-breakpoint="1024" data-close-on-anchor="no">
+									data-responsive-breakpoint="1024" data-close-on-anchor="yes">
 									<button class="elementskit-menu-hamburger elementskit-menu-toggler" type="button"
 										aria-expanded="false" aria-controls="ekit-megamenu-single-page-menu"
 										aria-label="Menu">
@@ -14007,6 +14007,19 @@
 
 			goToTopBtn.addEventListener('click', function () {
 				window.scrollTo({ top: 0, behavior: 'smooth' });
+			});
+
+			document.addEventListener('click', function (e) {
+				const link = e.target.closest('.elementskit-navbar-nav a:not(.ekit-menu-dropdown-toggle)');
+				if (!link) return;
+				const container = link.closest('.elementskit-menu-container.active');
+				if (!container) return;
+				const closeBtn = container.querySelector('.elementskit-menu-close.elementskit-menu-toggler');
+				if (closeBtn) {
+					setTimeout(function () {
+						closeBtn.click();
+					}, 50);
+				}
 			});
 		})();
 	</script>
