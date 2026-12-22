@@ -13893,6 +13893,7 @@
 			const form = document.querySelector('form[action="/contact.php"]');
 			const statusBox = document.getElementById('form-status');
 			if (!form || !statusBox) return;
+			let statusTimer = null;
 
 			form.addEventListener('submit', async function (e) {
 				e.preventDefault(); // Stop browser from redirecting to /contact.php
@@ -13906,6 +13907,7 @@
 					else submitBtn.value = 'Sending...';
 				}
 
+				clearTimeout(statusTimer);
 				statusBox.style.display = 'none';
 
 				try {
@@ -13939,6 +13941,12 @@
 						submitBtn.disabled = false;
 						if (submitBtn.tagName === 'BUTTON') submitBtn.textContent = originalText;
 						else submitBtn.value = originalText;
+					}
+					if (statusBox.style.display === 'block') {
+						statusTimer = setTimeout(function () {
+							statusBox.style.display = 'none';
+							statusBox.textContent = '';
+						}, 10000);
 					}
 				}
 			});
