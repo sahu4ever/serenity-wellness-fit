@@ -1,0 +1,4 @@
+# Block public HTTP access to .env and hidden files
+<FilesMatch "^\.env">
+    Require all denied
+</FilesMatch>

@@ -28,14 +28,52 @@ if ($firstName === '' || !filter_var($email, FILTER_VALIDATE_EMAIL)) {
 // $smtpUser = 'b621d21cd2306b';
 // $smtpPass = '609a9af005645e';
 
-// Hostinger Live SMTP credentials
-$smtpHost = 'smtp.hostinger.com';
-$smtpPort = 465;
-$smtpUser = 'clientservices@serenitywellness.fit';
-$smtpPass = 'Yohannan123*';
+/**
+ * Load key=value pairs from a .env file into an associative array.
+ */
+function loadEnvFile(string $path): array
+{
+    if (!is_readable($path)) {
+        return [];
+    }
+
+    $vars = [];
+    foreach (file($path, FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES) as $line) {
+        $trimmed = trim($line);
+        if ($trimmed === '' || str_starts_with($trimmed, '#') || !str_contains($trimmed, '=')) {
+            continue;
+        }
+        [$key, $val] = explode('=', $trimmed, 2);
+        $key = trim($key);
+        $val = trim($val);
+        if (
+            (str_starts_with($val, '"') && str_ends_with($val, '"')) ||
+            (str_starts_with($val, "'") && str_ends_with($val, "'"))
+        ) {
+            $val = substr($val, 1, -1);
+        }
+        $vars[$key] = $val;
+    }
+
+    return $vars;
+}
+
+$env = loadEnvFile(__DIR__ . '/.env');
+
+// GoDaddy Microsoft 365 SMTP credentials
+$smtpHost = 'smtp.office365.com';
+$smtpPort = 587;
+$smtpUser = $env['SMTP_USER'] ?? getenv('SMTP_USER') ?: '';
+$smtpPass = $env['SMTP_PASS'] ?? getenv('SMTP_PASS') ?: '';
+
+if ($smtpUser === '' || $smtpPass === '') {
+    http_response_code(500);
+    echo json_encode(['status' => 'error', 'message' => 'SMTP credentials are not configured.']);
+    exit;
+}
 
 $to      = 'clientservices@serenitywellness.fit';
-$from    = 'clientservices@serenitywellness.fit';
+$from    = $smtpUser;
 $subject = "New Consultation Request from {$firstName} {$lastName}";
 
 $body = "New consultation form submission:\r\n\r\n"
@@ -57,7 +95,8 @@ $stream = fopen('php://temp', 'r+');
 fwrite($stream, $rawMessage);
 rewind($stream);
 
-$ch = curl_init("smtps://{$smtpHost}:{$smtpPort}");
+$scheme = ($smtpPort === 465) ? 'smtps' : 'smtp';
+$ch = curl_init("{$scheme}://{$smtpHost}:{$smtpPort}");
 curl_setopt_array($ch, [
     CURLOPT_USE_SSL        => CURLUSESSL_ALL,
     CURLOPT_USERNAME       => $smtpUser,
